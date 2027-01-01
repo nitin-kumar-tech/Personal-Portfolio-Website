@@ -905,3 +905,41 @@ h3.my-profession {
     }
 
 }
+
+/* other skills (labels under the skill bars) */
+.about .about-content .skills .other-skills {
+    margin-top: 10px;
+}
+
+.about .about-content .skills .other-skills h5 {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 12px;
+    color: var(--text-black-900);
+}
+
+.about .about-content .skills .other-skills ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    list-style: none;
+}
+
+.about .about-content .skills .other-skills li {
+    font-size: 14px;
+    padding: 5px 12px;
+    border-radius: 20px;
+    color: var(--text-black-700);
+    background: var(--bg-black-100);
+    border: 1px solid var(--bg-black-50);
+}
+
+.contact .contact-info-item p a {
+    color: inherit;
+    text-decoration: underline;
+}
+
+/* long email address must not run off small screens */
+.about .about-content .personal-info .info-item p span {
+    overflow-wrap: anywhere;
+}

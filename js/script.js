@@ -50,7 +50,7 @@ window.addEventListener('load', setActiveLink);
 if (document.querySelector('.typing')) {
     /* eslint-disable no-undef */
     new Typed('.typing', {
-        strings: ["Backend Developer", "Python Developer", "Java Developer", "Spring Boot Developer"],
+        strings: ["Python Developer", "Chatbot Developer", "Machine Learning Student", "Final-year CSE Student"],
         typeSpeed: 80,
         backSpeed: 40,
         backDelay: 1500,
@@ -150,7 +150,7 @@ if (contactForm) {
         // No backend is connected yet, so we open the user's email client
         // with the message pre-filled. Replace this with a real fetch()
         // call to your backend/API once you have one set up.
-        const mailto = `mailto:Nitinsangwan090@gmail.com?subject=${encodeURIComponent(subjectInput.value)}&body=${encodeURIComponent(
+        const mailto = `mailto:nitinsangwan090@gmail.com?subject=${encodeURIComponent(subjectInput.value)}&body=${encodeURIComponent(
             `Name: ${nameInput.value}\nEmail: ${emailInput.value}\n\n${messageInput.value}`
         )}`;
         window.location.href = mailto;
